@@ -1,3 +1,5 @@
+### IHuobiClientSpotApi
+`HuobiClient > SpotApi `  
 *[generated documentation]*  
 *Spot API endpoints*
   

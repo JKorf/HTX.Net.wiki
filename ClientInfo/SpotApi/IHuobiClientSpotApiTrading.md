@@ -1,3 +1,5 @@
+### IHuobiClientSpotApiTrading
+`HuobiClient > SpotApi > Trading`  
 *[generated documentation]*  
 *Huobi trading endpoints, placing and mananging orders.*
   

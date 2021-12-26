@@ -1,3 +1,4 @@
+### IHuobiClient
 *[generated documentation]*  
 *Client for accessing the Huobi API.*
   

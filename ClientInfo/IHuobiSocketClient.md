@@ -1,3 +1,4 @@
+### IHuobiSocketClient
 *[generated documentation]*  
 *Client for accessing the Huobi websocket API.*
   
