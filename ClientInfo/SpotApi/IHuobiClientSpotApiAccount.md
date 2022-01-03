@@ -1,6 +1,5 @@
-### IHuobiClientSpotApiAccount
-`HuobiClient > SpotApi > Account`  
 *[generated documentation]*  
+`HuobiClient > SpotApi > Account`  
 *Huobi account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 

@@ -1,6 +1,5 @@
-### IHuobiSocketClientSpotStreams
-`HuobiClient > SpotApi > SpotStreams`  
 *[generated documentation]*  
+`HuobiClient > SpotApi > SpotStreams`  
 *Spot streams*
   
 
