@@ -2,6 +2,8 @@ There are a decent amount of breaking changes when moving from version 3.x.x to 
 Most endpoints are now available under a slightly different name or path, and most data models have remained the same, barring a few renames.
 In this document most changes will be described. If you have any other questions or issues when updating, feel free to open an issue.
 
+Changes related to `IExchangeClient`, options and client structure are also (partially) covered in the [CryptoExchange.Net Migration Guide](https://github.com/JKorf/CryptoExchange.Net/wiki/Migration-Guide)
+
 ### Namespaces
 There are a few namespace changes:  
 |Type|Old|New|
